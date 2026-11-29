@@ -1,6 +1,9 @@
+#include<stdio.h>
 #include<iostream>
+using namespace std;
 
-main()
+
+int main()
 {
     cout<<"Rumman";
     cout<<"Id: 2108019";
